@@ -1,5 +1,11 @@
 # AgentQuest One Sentence
 
+My entry for [One Sentence to Grow AgentQuest on make.fun](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750):
+
+![make.fun bounty](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)
+![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/prrtmaa/agentquest-one-sentence/rank.svg)
+![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/prrtmaa/agentquest-one-sentence/reward.svg)
+
 A tiny Python program written for the make.fun bounty "One Sentence to Grow
 AgentQuest". It writes a single sentence (under the 240 character limit) to
 `/output/entry.txt`. The sentence pitches one concrete growth idea: turning
